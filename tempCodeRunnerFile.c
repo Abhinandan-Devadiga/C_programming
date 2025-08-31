@@ -1,0 +1,1 @@
+    printf("No. of zero's : %d\n",countZero(num));

@@ -1,0 +1,1 @@
+  printf("Area of Rectangle is : %f\n",rectangle(a,b));
